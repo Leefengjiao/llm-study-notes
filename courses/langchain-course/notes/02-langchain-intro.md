@@ -305,9 +305,9 @@ result = agent_executor.invoke({"input": "杭州今天天气如何？适合出�
 
 ## 🔗 关联阅读
 
-- [Prompt Engineering 基础](../../topics/09-prompt-engineering.md)
-- [LLM Agent 基础](../../topics/14-agents.md)
-- [RAG 基础](../../topics/11-rag.md)
+- [Prompt Engineering 基础](/topics/09-prompt-engineering.md)
+- [LLM Agent 基础](/topics/14-agents.md)
+- [RAG 基础](/topics/11-rag.md)
 
 ---
 

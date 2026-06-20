@@ -1,0 +1,14 @@
+{
+  "name": "llm-study-notes",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "LLM 学习笔记 - 大模型学习路线图与面试问答",
+  "scripts": {
+    "dev": "vitepress dev .",
+    "build": "vitepress build .",
+    "preview": "vitepress preview ."
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.0"
+  }
+}
