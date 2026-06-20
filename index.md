@@ -5,6 +5,9 @@ hero:
   name: "🧠 LLM 学习笔记"
   text: "从基础原理到面试实战"
   tagline: "系统掌握大语言模型 • 15 篇核心笔记 • 70+ 道面试问答 • LangChain 实战"
+  image:
+    src: /hero.svg
+    alt: LLM 学习笔记
   actions:
     - theme: brand
       text: 📖 开始学习
@@ -15,9 +18,6 @@ hero:
     - theme: alt
       text: 🦜 LangChain 课程
       link: /courses/langchain-course/README
-    - theme: github
-      text: GitHub
-      link: https://github.com/Leefengjiao/llm-study-notes
 
 features:
   - icon: 📗
